@@ -1,0 +1,11 @@
+COMO GERAR O APK (pelo GitHub, sem instalar programas)
+1. Extraia o zip no computador.
+2. Crie uma conta em github.com e um repositório novo.
+3. Em "uploading an existing file", arraste todo o conteúdo da pasta.
+4. Confira se o arquivo .github/workflows/apk.yml subiu (pastas ocultas às vezes ficam de fora).
+   Se não subiu: Add file > Create new file, digite esse caminho como nome e cole o conteúdo.
+5. Abra a aba Actions > Gerar APK. Espere ficar verde.
+6. Baixe "batalha-brainrot-apk", extraia e instale o app-debug.apk no celular
+   (o Android vai pedir para permitir a instalação de fontes desconhecidas).
+
+Alternativa: abrir a pasta no Android Studio e usar Build > Build APK(s).
